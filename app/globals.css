@@ -1,26 +1,165 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@import "pretendard/dist/web/variable/pretendardvariable.css";
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Font */
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system,
+    BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI",
+    "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic",
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+
+  /* Primary */
+  --color-primary-500: #f00029;
+  --color-primary-400: #f33354;
+  --color-primary-300: #f55470;
+  --color-primary-200: #f88a9d;
+  --color-primary-50: #fee6ea;
+
+  /* Secondary */
+  --color-secondary-500: #ffc300;
+  --color-secondary-200: #ffe38a;
+  --color-secondary-50: #fff9e6;
+
+  /* Gray */
+  --color-gray-900: #212121;
+  --color-gray-800: #424242;
+  --color-gray-700: #616161;
+  --color-gray-600: #757575;
+  --color-gray-500: #9e9e9e;
+  --color-gray-400: #bdbdbd;
+  --color-gray-300: #e0e0e0;
+  --color-gray-200: #eeeeee;
+  --color-gray-100: #f5f5f5;
+  --color-gray-50: #fafafa;
+
+  /* Black & White */
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  /* Semantic - Text */
+  --color-text-primary: #212121;
+  --color-text-secondary: #616161;
+  --color-text-tertiary: #9e9e9e;
+  --color-text-on-primary: #ffffff;
+
+  /* Semantic - Status */
+  --color-status-red: #ff383c;
+  --color-status-blue: #0088ff;
+  --color-status-green: #34c759;
+
+  /* Background */
+  --color-scaffold: #ffffff;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* ===== Typography Utilities ===== */
+
+/* Head */
+@utility head-20b {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+@utility head-18b {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+@utility head-16sb {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+@utility head-16m {
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+@utility head-13sb {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+/* Body */
+@utility body-15r {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+@utility body-14sb {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+@utility body-14r {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/* Caption */
+@utility caption-12r {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+/* Label */
+@utility label-16b {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+@utility label-16r {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+@utility label-14sb {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+@utility label-14m {
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+@utility label-13b {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+@utility label-13m {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+@utility label-12m {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+@utility label-10m {
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.25;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-scaffold);
+  color: var(--color-text-primary);
 }
